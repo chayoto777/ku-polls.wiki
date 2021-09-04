@@ -1,6 +1,6 @@
 ## Goal
-To create the survey app where the users can choose the question and votes that contain the data of user's
-for the polls question.
+To create the survey app where the users can choose the question and     
+votes that contain the data of user's for the polls question.
 
 ## Features
 1.Showing all the available polls.    
