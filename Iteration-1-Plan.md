@@ -14,3 +14,7 @@ for the polls question.
 2.The application able to pass all unit tests.    
 3.The application should have at least 2 interesting question.    
 4.All code commit and push to GitHub is on time.    
+
+## Retrospective
+1.Good coding for the web application
+2.Good UI design.
