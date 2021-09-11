@@ -1,5 +1,5 @@
 ## Goal
-Add the end date time of the poll and improve web page
+Add the end date time of the poll and improve web page.
 
 ## Features
 1. All the polls have their own result and their own vote.
